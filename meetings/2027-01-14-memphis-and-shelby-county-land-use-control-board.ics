@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-14-memphis-and-shelby-county-land-use-control-board@freedom-fe
+ rret
+DTSTAMP:20261225T070745Z
+DTSTART:20270114T150000Z
+DTEND:20270114T160000Z
+SUMMARY:Memphis and Shelby County Land Use Control Board
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/land-use-control-board-meeting-13/
+END:VEVENT
+END:VCALENDAR

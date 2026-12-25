@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2026-12-29-memphis-city-council-libraries-and-neighborhood-im@freedom-
+ ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20261229T183000Z
+DTEND:20261229T193000Z
+SUMMARY:Memphis City Council Libraries and Neighborhood Improvement Commit
+ tee
+LOCATION:Council Committee Room\, 5th floor\, City Hall
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-millington-municipal-schools-board-of-education@freedom-fer
+ ret
+DTSTAMP:20261225T070745Z
+DTSTART:20270105T000000Z
+DTEND:20270105T010000Z
+SUMMARY:Millington Municipal Schools Board of Education
+LOCATION:Millington Central High School Performing Arts Center
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.millingtonschools.org/agendas-minutes
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-bartlett-planning-commission@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270105T003000Z
+DTEND:20270105T013000Z
+SUMMARY:Bartlett Planning Commission
+LOCATION:City of Bartlett
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://bartletttn.portal.civicclerk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-memphis-city-council@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270105T220000Z
+DTEND:20270105T230000Z
+SUMMARY:Memphis City Council
+LOCATION:City Hall\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-germantown-planning-commission@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270105T233000Z
+DTEND:20270106T003000Z
+SUMMARY:Germantown Planning Commission
+LOCATION:City of Germantown
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-shelby-county-board-of-commissioners-committees@freedom-fer
+ ret
+DTSTAMP:20261225T070745Z
+DTSTART:20270106T143000Z
+DTEND:20270106T153000Z
+SUMMARY:Shelby County Board of Commissioners committees
+LOCATION:160 N. Main St.\, 6th floor
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://agenda.shelbycountytn.gov/OnBaseAgendaOnline/Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-lakeland-board-of-commissioners@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270107T233000Z
+DTEND:20270108T003000Z
+SUMMARY:Lakeland Board of Commissioners
+LOCATION:City Hall\, 10001 Highway 70
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://lakelandtn.portal.civicclerk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-board-of-county-commissioners@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270111T190000Z
+DTEND:20270111T200000Z
+SUMMARY:Board of County Commissioners
+LOCATION:160 N. Main St.\, First Floor Chambers
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://agenda.shelbycountytn.gov/OnBaseAgendaOnline/Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-germantown-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T000000Z
+DTEND:20270112T010000Z
+SUMMARY:Germantown Board of Mayor and Aldermen
+LOCATION:City of Germantown
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-millington-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T000000Z
+DTEND:20270112T010000Z
+SUMMARY:Millington Board of Mayor and Aldermen
+LOCATION:City of Millington
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.millingtontn.gov/AgendaCenter
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-center-city-revenue-finance-corporation-ccrfc@freedom-ferre
+ t
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T150000Z
+DTEND:20270112T160000Z
+SUMMARY:Center City Revenue Finance Corporation (CCRFC)
+LOCATION:114 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://downtownmemphis.com/agendas-minutes/january-12-2027-ccrfc
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-memphis-city-council-budget-committee@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T170000Z
+DTEND:20270112T180000Z
+SUMMARY:Memphis City Council Budget Committee
+LOCATION:Council Committee Room\, 5th floor\, City Hall
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-germantown-board-of-zoning-appeals@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T233000Z
+DTEND:20270113T003000Z
+SUMMARY:Germantown Board of Zoning Appeals
+LOCATION:City of Germantown
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-germantown-education-commission@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T233000Z
+DTEND:20270113T003000Z
+SUMMARY:Germantown Education Commission
+LOCATION:City of Germantown
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-memphis-and-shelby-county-land-use-control-board@freedom-fe
+ rret
+DTSTAMP:20261225T070745Z
+DTSTART:20270114T150000Z
+DTEND:20270114T160000Z
+SUMMARY:Memphis and Shelby County Land Use Control Board
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/land-use-control-board-meeting-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-bartlett-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270115T000000Z
+DTEND:20270115T010000Z
+SUMMARY:Bartlett Board of Mayor and Aldermen
+LOCATION:City Hall Council Chambers
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://bartletttn.portal.civicclerk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-germantown-bma-special-called-meeting-alderman-pos@freedom-
+ ferret
+DTSTAMP:20261225T070745Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Germantown BMA special called meeting (Alderman Position 5)
+LOCATION:City of Germantown
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-shelby-county-board-of-commissioners-committees@freedom-fer
+ ret
+DTSTAMP:20261225T070745Z
+DTSTART:20270127T143000Z
+DTEND:20270127T153000Z
+SUMMARY:Shelby County Board of Commissioners committees
+LOCATION:160 N. Main St.\, 6th floor
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://agenda.shelbycountytn.gov/OnBaseAgendaOnline/Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-memphis-and-shelby-county-board-of-adjustment@freedom-ferre
+ t
+DTSTAMP:20261225T070745Z
+DTSTART:20270127T200000Z
+DTEND:20270127T210000Z
+SUMMARY:Memphis and Shelby County Board of Adjustment
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/board-of-adjustment-meeting-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-memphis-shelby-county-airport-authority-board@freedom-ferre
+ t
+DTSTAMP:20261225T070745Z
+DTSTART:20270128T140000Z
+DTEND:20270128T150000Z
+SUMMARY:Memphis-Shelby County Airport Authority Board
+LOCATION:Shelby County Government
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://flymemphis.com/board-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-memphis-landmarks-commission@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270128T200000Z
+DTEND:20270128T210000Z
+SUMMARY:Memphis Landmarks Commission
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/landmarks-commission-9/
+END:VEVENT
+END:VCALENDAR

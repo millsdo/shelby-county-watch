@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-04-millington-municipal-schools-board-of-education@freedom-fer
+ ret
+DTSTAMP:20261225T070745Z
+DTSTART:20270105T000000Z
+DTEND:20270105T010000Z
+SUMMARY:Millington Municipal Schools Board of Education
+LOCATION:Millington Central High School Performing Arts Center
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.millingtonschools.org/agendas-minutes
+END:VEVENT
+END:VCALENDAR

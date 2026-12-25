@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-28-memphis-shelby-county-airport-authority-board@freedom-ferre
+ t
+DTSTAMP:20261225T070745Z
+DTSTART:20270128T140000Z
+DTEND:20270128T150000Z
+SUMMARY:Memphis-Shelby County Airport Authority Board
+LOCATION:Shelby County Government
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://flymemphis.com/board-meetings/
+END:VEVENT
+END:VCALENDAR

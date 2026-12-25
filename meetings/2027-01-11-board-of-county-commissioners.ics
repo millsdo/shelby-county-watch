@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-11-board-of-county-commissioners@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270111T190000Z
+DTEND:20270111T200000Z
+SUMMARY:Board of County Commissioners
+LOCATION:160 N. Main St.\, First Floor Chambers
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://agenda.shelbycountytn.gov/OnBaseAgendaOnline/Meetings
+END:VEVENT
+END:VCALENDAR

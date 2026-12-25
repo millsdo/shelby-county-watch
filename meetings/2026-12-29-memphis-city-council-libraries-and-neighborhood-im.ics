@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2026-12-29-memphis-city-council-libraries-and-neighborhood-im@freedom-
+ ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20261229T183000Z
+DTEND:20261229T193000Z
+SUMMARY:Memphis City Council Libraries and Neighborhood Improvement Commit
+ tee
+LOCATION:Council Committee Room\, 5th floor\, City Hall
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+END:VCALENDAR

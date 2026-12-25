@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-27-memphis-and-shelby-county-board-of-adjustment@freedom-ferre
+ t
+DTSTAMP:20261225T070745Z
+DTSTART:20270127T200000Z
+DTEND:20270127T210000Z
+SUMMARY:Memphis and Shelby County Board of Adjustment
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/board-of-adjustment-meeting-10/
+END:VEVENT
+END:VCALENDAR

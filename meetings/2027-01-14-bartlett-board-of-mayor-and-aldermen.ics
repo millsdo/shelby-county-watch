@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-14-bartlett-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270115T000000Z
+DTEND:20270115T010000Z
+SUMMARY:Bartlett Board of Mayor and Aldermen
+LOCATION:City Hall Council Chambers
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://bartletttn.portal.civicclerk.com/
+END:VEVENT
+END:VCALENDAR

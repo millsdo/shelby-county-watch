@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-28-memphis-landmarks-commission@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270128T200000Z
+DTEND:20270128T210000Z
+SUMMARY:Memphis Landmarks Commission
+LOCATION:City Council Chambers\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/landmarks-commission-9/
+END:VEVENT
+END:VCALENDAR

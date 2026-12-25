@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-11-millington-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261225T070745Z
+DTSTART:20270112T000000Z
+DTEND:20270112T010000Z
+SUMMARY:Millington Board of Mayor and Aldermen
+LOCATION:City of Millington
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.millingtontn.gov/AgendaCenter
+END:VEVENT
+END:VCALENDAR
