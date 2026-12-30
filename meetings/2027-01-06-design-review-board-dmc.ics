@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-06-design-review-board-dmc@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270106T220000Z
+DTEND:20270106T230000Z
+SUMMARY:Design Review Board (DMC)
+LOCATION:114 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://downtownmemphis.com/about-us/boards-committees
+END:VEVENT
+END:VCALENDAR

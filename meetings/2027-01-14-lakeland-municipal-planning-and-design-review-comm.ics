@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-14-lakeland-municipal-planning-and-design-review-comm@freedom-
+ ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270114T233000Z
+DTEND:20270115T003000Z
+SUMMARY:Lakeland Municipal Planning and Design Review Commission
+LOCATION:City Hall\, 10001 Highway 70
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://lakelandtn.portal.civicclerk.com/
+END:VEVENT
+END:VCALENDAR

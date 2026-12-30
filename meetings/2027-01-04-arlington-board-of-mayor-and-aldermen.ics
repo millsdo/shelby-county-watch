@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-04-arlington-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270104T233000Z
+DTEND:20270105T003000Z
+SUMMARY:Arlington Board of Mayor and Aldermen
+LOCATION:Town Hall\, 5854 Airline Rd
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.townofarlington.org/events
+END:VEVENT
+END:VCALENDAR

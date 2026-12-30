@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-26-memphis-shelby-county-schools-board-business-meeti@freedom-
+ ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270126T233000Z
+DTEND:20270127T003000Z
+SUMMARY:Memphis-Shelby County Schools Board business meeting
+LOCATION:160 Glenn Rogers Sr. Street
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.scsk12.org/board/?PN=85
+END:VEVENT
+END:VCALENDAR

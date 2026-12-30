@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-05-educational-oversight-board-of-memphis-shelby-coun@freedom-
+ ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270105T190000Z
+DTEND:20270105T200000Z
+SUMMARY:Educational Oversight Board of Memphis-Shelby County Schools - Com
+ munity Engagement Committee
+LOCATION:Virtual (Microsoft Teams)
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.tn.gov/mscsob/meetings/2027/1/5/educational-oversight-board-for-m
+ emphis-shelby-county-schools---community-engagement-committee.html
+END:VEVENT
+END:VCALENDAR

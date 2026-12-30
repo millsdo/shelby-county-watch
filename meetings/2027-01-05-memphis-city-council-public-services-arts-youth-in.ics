@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-05-memphis-city-council-public-services-arts-youth-in@freedom-
+ ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:Memphis City Council Public Services\, Arts & Youth Initiatives Co
+ mmittee
+LOCATION:City Hall\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+END:VCALENDAR

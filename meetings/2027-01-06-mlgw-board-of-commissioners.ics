@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-06-mlgw-board-of-commissioners@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270106T143000Z
+DTEND:20270106T153000Z
+SUMMARY:MLGW Board of Commissioners
+LOCATION:City of Memphis
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://mlgw.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2424
+END:VEVENT
+END:VCALENDAR

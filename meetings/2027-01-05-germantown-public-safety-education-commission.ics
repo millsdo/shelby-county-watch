@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-05-germantown-public-safety-education-commission@freedom-ferre
+ t
+DTSTAMP:20261230T132254Z
+DTSTART:20270105T233000Z
+DTEND:20270106T003000Z
+SUMMARY:Germantown Public Safety Education Commission
+LOCATION:GPD Training Room\, 1930 S. Germantown Rd.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+END:VCALENDAR

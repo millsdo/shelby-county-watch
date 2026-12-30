@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-25-germantown-board-of-mayor-and-aldermen@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270126T000000Z
+DTEND:20270126T010000Z
+SUMMARY:Germantown Board of Mayor and Aldermen
+LOCATION:City Hall Council Chambers\, 1930 S. Germantown Rd
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://www.germantown-tn.gov/government/city-boards-commissions/board-and-co
+ mmission-schedules-and-archives
+END:VEVENT
+END:VCALENDAR

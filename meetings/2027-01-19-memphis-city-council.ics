@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-19-memphis-city-council@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270119T220000Z
+DTEND:20270119T230000Z
+SUMMARY:Memphis City Council
+LOCATION:City Hall\, 125 N. Main St.
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/city-council-meeting-24/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2027-01-01-memphis-city-council-public-safety-homeland-securi@freedom-
+ ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20270101T164500Z
+DTEND:20270101T174500Z
+SUMMARY:Memphis City Council Public Safety & Homeland Security Committee
+LOCATION:City of Memphis
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphis.granicus.com/ViewPublisher.php?view_id=2
+END:VEVENT
+END:VCALENDAR

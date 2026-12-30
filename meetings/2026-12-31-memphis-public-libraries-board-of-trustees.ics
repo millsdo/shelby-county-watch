@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Freedom Ferret//Shelby County meetings//EN
+X-WR-CALNAME:Shelby County meetings
+BEGIN:VEVENT
+UID:2026-12-31-memphis-public-libraries-board-of-trustees@freedom-ferret
+DTSTAMP:20261230T132254Z
+DTSTART:20261231T190000Z
+DTEND:20261231T200000Z
+SUMMARY:Memphis Public Libraries Board of Trustees
+LOCATION:Benjamin L. Hooks Central Library\, 3030 Poplar Ave
+DESCRIPTION:Check the official page before you go\; times can change. http
+ s://memphistn.gov/event/board-of-trustees-meeting/2026-12-31/
+END:VEVENT
+END:VCALENDAR
